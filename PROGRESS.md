@@ -1,6 +1,6 @@
-﻿# Progress
+# Progress
 
-Last worked on: 2026-11-08 - Checks 1-5 passed; next is Check 6 (Azure)
+Last worked on: 2026-11-29 - Azure safety setup done; next is the e-NTU derivation
 
 ## Phase 0 - Groundwork
 
@@ -10,7 +10,7 @@ Last worked on: 2026-11-08 - Checks 1-5 passed; next is Check 6 (Azure)
 - [x] Python packages installed (incl. PyFluent 0.43.0)
 - [x] Fluent opens from launcher with no licence error
 - [x] PyFluent connects to running Fluent (scripts\check_pyfluent.py)
-- [ ] Azure credit loaded, resource group + budget alert
+- [x] Azure credit loaded, resource group (rg-hx-twin) + budget alert (hx-twin-budget, CA$10/month, 50% + 90%)
 - [ ] ADT Explorer quickstart done
 
 ### Engineering
